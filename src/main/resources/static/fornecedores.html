@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlugVendas - Fornecedores</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <img src="img/PlugVendasLogo.png"
+             alt="Logo PlugVendas"
+             class="logo">
+        <a href="index.html" class="btn btn-top">Voltar</a>
+    </header>
+
+    <main class="page-content">
+
+        <h1>CADASTRO DE FORNECEDORES</h1>
+
+        <section class="form-container">
+
+            <form id="formFornecedor">
+
+                <div class="form-group">
+                    <label for="nomeEmpresa">Nome da empresa:</label>
+                    <input type="text" id="nomeEmpresa" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cnpj">CNPJ:</label>
+                    <input type="text" id="cnpj" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contato">Contato:</label>
+                    <input type="text" id="contato" required>
+                </div>
+
+                <div class="btn-group">
+                    <button type="submit" class="btn">Salvar</button>
+                    <button type="button" class="btn" id="btnListarFornecedores">Listar</button>
+                </div>
+
+            </form>
+
+            <p id="mensagemFornecedor" class="mensagem"></p>
+
+            <div id="listaFornecedores"></div>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+

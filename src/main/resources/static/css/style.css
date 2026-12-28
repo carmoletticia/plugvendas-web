@@ -1,0 +1,221 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #111111;
+}
+
+/* CABEÇALHO */
+.top-header {
+    width: 100%;
+    min-height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 15px;
+}
+
+.logo {
+    width: 260px;
+    max-width: 65%;
+    height: auto;
+}
+
+.btn-top {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+}
+
+/* BOTÕES */
+.btn {
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 25px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #333333;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* TÍTULOS */
+h1, h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: #111111;
+}
+
+h3 {
+    margin-bottom: 15px;
+}
+
+/* CONTEÚDO */
+.page-content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 20px auto 50px;
+}
+
+.menu-container {
+    width: 300px;
+    max-width: 90%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-container .btn {
+    width: 100%;
+}
+
+/* FORMULÁRIOS */
+.form-container {
+    width: 90%;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+.form-group {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #999999;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* TABELAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #eeeeee;
+}
+
+/* MENSAGENS */
+.mensagem {
+    text-align: center;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.sucesso {
+    color: #348b27;
+}
+
+.erro {
+    color: #c62828;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    .top-header {
+        min-height: 110px;
+    }
+
+    .logo {
+        width: 210px;
+    }
+
+    .btn-top {
+        right: 10px;
+        top: 10px;
+    }
+
+    .form-group {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .form-container {
+        padding: 10px;
+    }
+
+    .btn-group {
+        gap: 10px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 6px;
+    }
+}
+
+
+/* Tela de Login */
+.texto-login {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 15px;
+}
+
+.termos {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    margin-top: 25px;
+    line-height: 1.5;
+}
+
+#formLogin {
+    max-width: 550px;
+    margin: 0 auto;
+}

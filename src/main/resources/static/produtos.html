@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlugVendas - Produtos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <img src="img/PlugVendasLogo.png"
+             alt="Logo PlugVendas"
+             class="logo">
+        <a href="index.html" class="btn btn-top">Voltar</a>
+    </header>
+
+    <main class="page-content">
+
+        <h1>CADASTRO DE PRODUTOS</h1>
+
+        <section class="form-container">
+
+            <form id="formProduto">
+
+                <div class="form-group">
+                    <label for="nomeProduto">Nome do produto:</label>
+                    <input type="text" id="nomeProduto" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="preco">Preço:</label>
+                    <input type="number" id="preco" step="0.01" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantidade">Quantidade em estoque:</label>
+                    <input type="number" id="quantidade" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="fornecedor">Fornecedor:</label>
+                    <input type="text" id="fornecedor" required>
+                </div>
+
+                <div class="btn-group">
+                    <button type="submit" class="btn">Salvar</button>
+                    <button type="button" class="btn" id="btnAtualizar">Atualizar</button>
+                    <button type="button" class="btn" id="btnListarProdutos">Listar</button>
+                </div>
+
+            </form>
+
+            <p id="mensagemProduto" class="mensagem"></p>
+
+            <div id="listaProdutos"></div>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

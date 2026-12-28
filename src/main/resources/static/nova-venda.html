@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlugVendas - Realizar Venda</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <img src="img/PlugVendasLogo.png"
+             alt="Logo PlugVendas"
+             class="logo">
+        <a href="index.html" class="btn btn-top">Voltar</a>
+    </header>
+
+    <main class="page-content">
+
+        <h1>REALIZAR VENDA</h1>
+
+        <section class="form-container">
+
+            <form id="formVenda">
+
+                <div class="form-group">
+                    <label for="produtoVenda">Produto:</label>
+                    <select id="produtoVenda" required>
+                        <option value="">Selecione um produto</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="quantidadeVenda">Quantidade:</label>
+                    <input type="number" id="quantidadeVenda" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="clienteVenda">Cliente:</label>
+                    <select id="clienteVenda" required>
+                        <option value="">Selecione um cliente</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="valorTotal">Valor total:</label>
+                    <input type="text" id="valorTotal" readonly>
+                </div>
+
+                <div class="btn-group">
+                    <button type="button" class="btn" id="btnAdicionarProduto">Adicionar produto</button>
+                    <button type="button" class="btn" id="btnFinalizarVenda">Finalizar venda</button>
+                    <button type="reset" class="btn" id="btnCancelarVenda">Cancelar</button>
+                </div>
+
+            </form>
+
+            <p id="mensagemNovaVenda" class="mensagem"></p>
+
+            <div id="itensVenda"></div>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
